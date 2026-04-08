@@ -26,7 +26,7 @@ dotnet publish .\SimpleXrayClient\SimpleXrayClient.csproj -c Release -r win-x64 
 
 ## Что положить рядом с `SimpleXrayClient.exe`
 
-Скачайте архив для Windows с [релизов Xray-core](https://github.com/XTLS/Xray-core/releases) (например `Xray-windows-64.zip`) и распакуйте в ту же папку, что и клиент:
+Скачайте архив для Windows с [релизов Xray-core](https://github.com/XTLS/Xray-core/releases) (например [Xray-windows-64.zip](https://github.com/XTLS/Xray-core/releases/download/v26.3.27/Xray-windows-64.zip)) и распакуйте в ту же папку, что и клиент:
 
 | Файл | Назначение |
 |------|------------|
